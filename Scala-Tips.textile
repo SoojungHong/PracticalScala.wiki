@@ -4,5 +4,8 @@ The difference between them is, that a val is executed when it is defined wherea
 [2] Understanding def
 (example) 
  def longProperty: (Config, String) => Long = (config: Config, path: String) => config.getLong(path)
+(Explanation) 
+'longProperty' is function Name
+return value is Long and mapping is (Config, String) to map config.getLong()
 
 
