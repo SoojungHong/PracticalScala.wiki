@@ -1,4 +1,6 @@
+---------------------------------------------------
 To refer $"value", import sqlContext.implicits._ 
+---------------------------------------------------
 Code example > 
 val sqlContext = new SQLContext(sc)
     import sqlContext.implicits._ //implicits method for converting common Scala objects into DataFrames such as $"colname" into Column
