@@ -1,0 +1,9 @@
+To refer $"value", import sqlContext.implicits._ 
+Code example > 
+val sqlContext = new SQLContext(sc)
+    import sqlContext.implicits._ //implicits method for converting common Scala objects into DataFrames such as $"colname" into Column
+    sqlContext.read.text(path).
+      select(input_file_name, $"value").
+      as[(String, String)]. // Optionally convert to Dataset
+      rdd. // or RDD
+      take(10).foreach(println)
